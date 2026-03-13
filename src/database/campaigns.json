@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1773379793452,
+    "message": "Hola 👋 este es un mensaje de prueba",
+    "link": "https://google.com",
+    "contacts": 1,
+    "sent": 1,
+    "failed": 0,
+    "date": "2026-03-13T05:29:53.452Z"
+  },
+  {
+    "id": 1773379847319,
+    "message": "Hola dirk soy limberg 👋 este es un mensaje de prueba del nuevo sistema de mensajeria Masiva de libre Juventudes de Jp ",
+    "link": "https://google.com",
+    "contacts": 1,
+    "sent": 1,
+    "failed": 0,
+    "date": "2026-03-13T05:30:47.319Z"
+  },
+  {
+    "id": 1773380000295,
+    "message": "Hola dirk soy limberg 👋 este es un mensaje de prueba del nuevo sistema de mensajeria Masiva de libre Juventudes de Jp ",
+    "link": "https://google.com",
+    "contacts": 1,
+    "sent": 1,
+    "failed": 0,
+    "date": "2026-03-13T05:33:20.295Z"
+  },
+  {
+    "id": 1773380012356,
+    "message": "Hola dirk soy limberg 👋 este es un mensaje de prueba del nuevo sistema de mensajeria Masiva de libre Juventudes de Jp ",
+    "link": "https://google.com",
+    "contacts": 1,
+    "sent": 1,
+    "failed": 0,
+    "date": "2026-03-13T05:33:32.356Z"
+  },
+  {
+    "id": 1773381450344,
+    "message": "Hola dirk soy limberg 👋 este es un mensaje de prueba del nuevo sistema de mensajeria Masiva de libre Juventudes de Jp ",
+    "link": "https://google.com",
+    "contacts": 1,
+    "sent": 1,
+    "failed": 0,
+    "date": "2026-03-13T05:57:30.344Z"
+  },
+  {
+    "id": 1773381668720,
+    "message": "Hola soy limberg 👋 este es un mensaje de prueba del nuevo sistema de mensajeria Masiva de libre Juventudes de Jp ",
+    "link": "https://google.com",
+    "contacts": 35,
+    "sent": 35,
+    "failed": 0,
+    "date": "2026-03-13T06:01:08.720Z"
+  }
+]
